@@ -1,0 +1,7 @@
+{
+  "name": "FDBCRM.IO",
+  "description": "A new era in banking and barbering. Funding products for Personal, Business, Residential, and Commercial needs.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
